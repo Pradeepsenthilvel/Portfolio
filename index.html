@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of a MERN Stack Developer & Aspiring Java Developer">
+    <title>Portfolio | System Logic Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- System Memory & Performance HUD -->
+    <div id="system-hud">
+        <div class="hud-item"><i class="fas fa-network-wired"></i> PING: <span id="ping-stats">12ms</span></div>
+        <div class="hud-item"><i class="fas fa-microchip"></i> CPU: <span id="cpu-load">4%</span></div>
+        <div class="hud-item"><i class="fas fa-memory"></i> MEM: <span id="ram-load">84MB</span></div>
+        <div class="hud-item"><i class="fas fa-clock"></i> UPT: <span id="uptime">0s</span></div>
+    </div>
+
+    <!-- 1. Boot Sequence Overlay -->
+    <div id="boot-screen">
+        <div id="boot-text"></div>
+    </div>
+
+    <!-- 2. Matrix Digital Rain Canvas -->
+    <canvas id="matrix-bg"></canvas>
+
+    <div class="grid-background"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="bracket">&lt;</span><span class="logo-text">Pradeepan</span><span
+                    class="bracket">/&gt;</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">01. Home</a></li>
+                <li><a href="#about">02. About</a></li>
+                <li><a href="#skills">03. Stack</a></li>
+                <li><a href="#projects">04. Projects</a></li>
+                <li><a href="#contact">05. Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="home" class="hero section fade-in">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <p class="greeting">const systemUser = "Pradeepan";</p>
+                    <h1 class="main-title">&lt;<span class="highlight">Pradeepan</span> /&gt;</h1>
+                    <div class="terminal-box">
+                        <div class="terminal-header">
+                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            <span class="terminal-title">bash -- port@dev:~</span>
+                        </div>
+                        <div class="terminal-body">
+                            <span class="prompt">user@dev:~$</span> <span id="typing-text"></span><span
+                                class="cursor">&nbsp;</span>
+                        </div>
+                    </div>
+                    <p class="hero-desc">Certified MERN Stack Developer building robust web applications. Aspiring Java
+                        Developer with foundational knowledge in Python and C. I bridge the gap between front-end
+                        aesthetics and backend architecture.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/Pradeepsenthilvel" target="_blank" class="social-btn"><span
+                                class="bracket">[</span>
+                            <i class="fab fa-github"></i> GitHub <span class="bracket">]</span></a>
+                        <a href="https://www.linkedin.com/in/pradeepan" target="_blank" class="social-btn"><span
+                                class="bracket">[</span> <i class="fab fa-linkedin"></i> LinkedIn <span
+                                class="bracket">]</span></a>
+                        <a href="https://www.instagram.com" target="_blank" class="social-btn"><span
+                                class="bracket">[</span> <i class="fab fa-instagram"></i> Instagram <span
+                                class="bracket">]</span></a>
+                    </div>
+                    <div class="cta-group">
+                        <a href="#skills" class="btn primary-btn">Execute .skills()</a>
+                        <a href="#projects" class="btn secondary-btn">cd ./projects</a>
+                    </div>
+                </div>
+                <div class="hero-image-container">
+                    <div class="tech-frame">
+                        <img src="on.jpg" alt="Developer Profile" class="profile-img"
+                            onerror="this.src='https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500&q=80';">
+                        <div class="scanline"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section fade-in">
+            <div class="section-title">
+                <h2>&lt;About_Me /&gt;</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text glass">
+                    <p>I am a passionate software developer dedicated to writing clean, efficient, and scalable code.
+                        With a strong certificate in the <strong>MERN</strong> (MongoDB, Express, React, Node.js) stack,
+                        I build dynamic web applications.</p>
+                    <p>Beyond the web, my curiosity drives me towards system-level programming and robust software
+                        architecture. I am actively expanding my expertise into <strong>Java</strong> to build
+                        heavy-duty software.</p>
+
+                    <!-- GitHub Live Stats Graph -->
+                    <div style="margin-top: 2rem;">
+                        <p class="greeting">// Live GitHub Commit Graph</p>
+                        <img src="https://ghchart.profile.tarampampam.com/pradeepan" alt="GitHub Commits"
+                            style="width: 100%; border-radius: 4px; filter: hue-rotate(85deg) saturate(1.5);">
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box glass"><span class="stat-number">MERN</span><span class="stat-label">Certified
+                            Dev</span></div>
+                    <div class="stat-box glass"><span class="stat-number">Java</span><span
+                            class="stat-label">Aspiring</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section fade-in">
+            <div class="section-title">
+                <h2>System.getEnvironment("Skills")</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category glass">
+                    <h3>Web Stack (MERN)</h3>
+                    <div class="skill-items">
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>MongoDB / NoSQL</span><span>90%</span></div>
+                            <div class="progress">
+                                <div class="progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>React.js</span><span>95%</span></div>
+                            <div class="progress">
+                                <div class="progress-fill" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Node.js & Express</span><span>85%</span></div>
+                            <div class="progress">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category glass">
+                    <h3>Core Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Java</span><span>80%</span></div>
+                            <div class="progress">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Python & C</span><span>85%</span></div>
+                            <div class="progress">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VS Code Projects Section -->
+        <section id="projects" class="projects section fade-in">
+            <div class="section-title">
+                <h2>cd ./projects</h2>
+                <div class="line"></div>
+            </div>
+            <div class="vscode-container glass">
+                <div class="vscode-sidebar">
+                    <div class="sidebar-title">EXPLORER</div>
+                    <div class="sidebar-folder"><i class="fas fa-chevron-down"></i> PORTFOLIO</div>
+                    <div class="file-list">
+                        <div class="file-item active" data-file="mern"><i class="fab fa-react"
+                                style="color: #61dafb;"></i> ECommerce.jsx</div>
+                        <div class="file-item" data-file="java"><i class="fab fa-java" style="color: #b07219;"></i>
+                            ServerApp.java</div>
+                        <div class="file-item" data-file="python"><i class="fab fa-python" style="color: #3776ab;"></i>
+                            DataScript.py</div>
+                    </div>
+                </div>
+                <div class="vscode-editor">
+                    <div class="editor-tabs">
+                        <div class="tab active" id="tab-title"><i class="fab fa-react" style="color: #61dafb;"></i>
+                            ECommerce.jsx</div>
+                    </div>
+                    <div class="editor-content" id="editor-content">
+                        <pre><code><span style="color:#c678dd;">import</span> <span style="color:#e06c75;">React</span> <span style="color:#c678dd;">from</span> <span style="color:#98c379;">'react'</span>;
+<span style="color:#7f848e;">// Full-Stack MERN E-Commerce Platform</span>
+<span style="color:#c678dd;">const</span> <span style="color:#e5c07b;">ECommerce</span> <span style="color:#56b6c2;">=</span> () <span style="color:#c678dd;">=></span> {
+  <span style="color:#c678dd;">return</span> (
+    &lt;<span style="color:#e06c75;">div</span>&gt;
+      &lt;<span style="color:#e06c75;">h1</span>&gt;Built with MongoDB, Express, React, NodeJS&lt;/<span style="color:#e06c75;">h1</span>&gt;
+      &lt;<span style="color:#e06c75;">ul</span>&gt;
+        &lt;<span style="color:#e06c75;">li</span>&gt;JWT Authentication & Security&lt;/<span style="color:#e06c75;">li</span>&gt;
+        &lt;<span style="color:#e06c75;">li</span>&gt;Redux State Management&lt;/<span style="color:#e06c75;">li</span>&gt;
+        &lt;<span style="color:#e06c75;">li</span>&gt;RESTful API Architecture&lt;/<span style="color:#e06c75;">li</span>&gt;
+      &lt;/<span style="color:#e06c75;">ul</span>&gt;
+    &lt;/<span style="color:#e06c75;">div</span>&gt;
+  );
+};
+<span style="color:#c678dd;">export default</span> <span style="color:#e5c07b;">ECommerce</span>;</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section fade-in">
+            <div class="section-title">
+                <h2>sudo ./contact.sh</h2>
+                <div class="line"></div>
+            </div>
+            <div class="contact-container glass">
+                <div class="contact-info">
+                    <h3>Let's Build Something Awesome.</h3>
+                    <div class="info-item"><span class="icon">~#</span><span>developer@port.dev</span></div>
+                </div>
+                <div class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">String name;</label>
+                        <input type="text" id="name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">String message;</label>
+                        <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
+                    </div>
+                    <a id="whatsapp-btn" target="_blank" class="btn primary-btn submit-btn"
+                        style="text-align: center;">Send Message()</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with HTML, CSS & JS <br>&copy; 2026 Pradeepan.</p>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbot-toggle">
+            <i class="fas fa-terminal"></i>
+        </div>
+        <div class="chatbot-window glass" id="chatbot-window">
+            <div class="chatbot-header">
+                <span class="dot red" id="chatbot-close"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="terminal-title">PradBot.exe</span>
+            </div>
+            <div class="chatbot-body" id="chatbot-messages">
+                <div class="message bot"><span class="prompt">></span> System root initialized. I am PradBot. Type
+                    'help' or try standard commands like 'skills'. (hint: try 'sudo su' for root access).</div>
+            </div>
+            <div class="chatbot-input">
+                <span class="prompt">$</span>
+                <input type="text" id="chatbot-input" placeholder="Enter command..." autocomplete="off">
+                <button id="chatbot-send"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ensure logic bypasses cache completely via explicit new version param -->
+    <script src="script.js?v=9"></script>
+</body>
+
+</html>
